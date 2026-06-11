@@ -1,0 +1,1 @@
+A simple console calculator written in TypeScript using readline-sync for handling user input. The application also uses the keyInYN function to prompt users whether they want to continue, similar to confirmation prompts often used in npm package installations.
